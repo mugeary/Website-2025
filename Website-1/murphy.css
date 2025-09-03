@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Oswald:wght@200..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    background-color: #03070A;
+    text-align: center;
+}
+h1 {
+    color: #d13816;
+    font-style: italic;
+    font-size: 120px;
+    text-align: center;
+    font-weight: bold;
+    font-family: Oswald;
+    margin-bottom: 1px;
+    padding: 1px;
+}
+p {
+    color: white;
+    font-family: Oswald;
+    font-size: 70px;
+    margin-top: 1px;
+    font-style: italic;
+    padding: 0px;
+}
+.intro {
+    color: white;
+    font-family: Nata Sans;
+    font-size: 25px;
+    padding-top: px;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 20px;
+}
+.heading {
+    margin-top: 0px;
+    padding-top: 0px;
+    background-color: #004c4c;
+    border-radius: 50px;
+    border-width: 100;
+}
+img {
+    border: white solid 2px;
+    border-radius: 20px;
+    margin-left: 20px;
+}
+a {
+    font-size: 30px;
+    color: #d13816;
+    text-decoration: none;
+    font-family: Open Sans;
+    font-style: normal;
+}
+.subheading {
+    color: white;
+    font-size: 60px;
+    text-decoration: none;
+    padding: 10px;
+    font-family: Open Sans;
+    font-style: normal;
+}
